@@ -330,7 +330,7 @@ export default function Hero() {
             letterSpacing: "-1px",
           }}
         >
-          Check your Card,
+          Confirm your card,
           <br />
           <span className="text-[#e8503a]">Know its Worth.</span>
         </h1>
